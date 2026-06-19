@@ -1,0 +1,9 @@
+# Generated SQLite databases and sandbox copies
+*.db
+_sandboxes/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
